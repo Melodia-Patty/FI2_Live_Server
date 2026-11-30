@@ -1,7 +1,7 @@
 export const TOP_COUNT = 15;
 const SETTING_KEYS = ['custominv', 'scenario', 'fullset', 'fullrandom', 'difficulty', 'brainy', 'wavelen', 'nonstop', 'horde', 'shortgame', 'nohorses', 'lesscav', 'oldstyle', 'breakset', 'fullboss', 'event'];
 const INVASION_WORDS = {
-  2: 'MordorIsengard',
+  2: 'Mordor & Isengard',
   3: 'Lotr',
   4: 'Mulan',
   5: 'Nightmare Isengard',
@@ -27,6 +27,10 @@ const INVASION_WORDS = {
   28: 'Dunland',
   29: 'Umbar',
   30: 'Persia',
+  31: 'Angband',
+  32: 'Barad-Dur',
+  33: 'Rhuns',
+  34: 'Rohan & Gondor',
 };
 const SCENARIO_DEFENDERS = { 2: 'The Gamblers', 10: 'The Jedi Council', 11: 'The Last Survivors' };
 const FULL_SETS = ['default', 'lotr', 'evil', 'humans', 'two towers', 'no chaos'];
